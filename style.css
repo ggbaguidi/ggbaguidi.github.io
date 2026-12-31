@@ -134,7 +134,7 @@ dd { margin: 0; min-width: 0; color: var(--soft); }
 }
 @media (max-width: 600px) {
   body { font-size: 13px; }
-  .header-inner { padding-inline: 18px; }
+  .header-inner { flex-wrap: wrap; padding: 8px 18px; }
   .header-status { display: none; }
   .transcript { padding: 24px 18px 150px; }
   .command-inner { padding: 8px 18px 11px; }

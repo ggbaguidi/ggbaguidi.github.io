@@ -72,7 +72,7 @@ function runCommand(raw) {
       break;
     case 'ls': case 'ls -l': case 'ls -la':
       document.getElementById('directory')?.scrollIntoView({ behavior: scrollBehavior, block: 'start' });
-      say('9 entries in ~/portfolio');
+      say('10 entries in ~/portfolio');
       break;
     case 'pwd': say('/home/guy/portfolio'); break;
     case 'whoami': jumpTo('about'); break;
